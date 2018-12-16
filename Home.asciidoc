@@ -12,7 +12,8 @@ User interactions shall be divided into two views, the _index_ and the _detail_.
 * The index shall allow the user to delete flashcards
 * The index shall allow the user to edit the "front" of flashcards
 * The index shall allow the user to inspect a flashcard
-+ This navigates to the detail view for that flashcard.
++
+This navigates to the detail view for that flashcard.
 
 === The Detail View
 * The detail view shall display the front and back of a flashcard.
