@@ -1,4 +1,4 @@
-This application is a coding exercise and will have No Real Application (TM). It's kinda neat though, and complicated enough that I probably wont finish it in a single sitting. Thus, THE PLAN:
+This application is a coding exercise and will have No Real Application(TM). It's kinda neat though, and complicated enough that I probably wont finish it in a single sitting. Thus, THE PLAN:
 
 = Application
 Create a system of digital flashcards. Users can create, edit, and delete their flashcards.
