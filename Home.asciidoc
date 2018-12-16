@@ -5,7 +5,13 @@ A system of digital flashcards, each with a "front" and a "back".
 
 == As a user I can...
 * Create a new flashcard
++
+A large (+) button on the index can create a new, empty flashcard that we then edit.
+
 * Edit an existing flashcard
 * Delete any flashcard
 * Browse my flashcards
++
+The index will load all the flashcards from the data source, showing their "fronts" only by default. We should be able to reveal the "back" of the cards somehow.
+
 * View the front and the back of my flashcards independently
