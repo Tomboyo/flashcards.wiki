@@ -12,6 +12,8 @@ A large (+) button on the index can create a new, empty flashcard that we then e
 * Delete any flashcard
 * Browse my flashcards
 +
-The index will load all the flashcards from the data source, showing their "fronts" only by default. We should be able to reveal the "back" of the cards somehow.
+The index will load all the flashcards from the data source
 
 * View the front and the back of my flashcards independently
++
+The front of every flashcard is revealed initially, and then we can "flip" the card over to reveal the back.
